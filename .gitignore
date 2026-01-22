@@ -66,6 +66,10 @@ typings/
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+*.code-workspace
 
 # VSCE Package
 *.vsix
+
+# local
+desktop.ini

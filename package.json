@@ -30,6 +30,5 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/erpbsg/bos-protocol-theme"
-  },
-  "icon": "images/icon.png"
+  }
 }
