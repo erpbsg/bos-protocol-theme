@@ -1,0 +1,35 @@
+{
+  "name": "bos-protocol-theme",
+  "displayName": "BOS Protocol | The Architect's Void",
+  "description": "A high-contrast, low-fatigue theme for obsessed builders. Designed for 12h+ deep work sessions. Part of the ERPBSG ecosystem.",
+  "version": "1.0.0",
+  "publisher": "erpbsg",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "BOS Protocol",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bos-protocol-color-theme.json"
+      }
+    ]
+  },
+  "keywords": [
+    "dark",
+    "high contrast",
+    "purple",
+    "violet",
+    "erpbsg",
+    "deep work"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/erpbsg/bos-protocol-theme"
+  },
+  "icon": "images/icon.png"
+}

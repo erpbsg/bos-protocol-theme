@@ -1,0 +1,35 @@
+# BOS Protocol: The Architect's Void
+
+> "Software engineering is art. The editor is your canvas. Don't build on a polluted one."
+
+**BOS Protocol** is more than just a color theme; it is a visual framework designed for the obsessed. Born within the **ERPBSG** ecosystem, this theme reflects our core philosophy: **Readability is Art.**
+
+## 1. The Philosophy
+Most themes are designed for "coding". This one is designed for **Architecture**. We've eliminated visual noise to help you focus on the logic, the flow, and the impact of your code.
+
+- **The Void (`#050507`):** A background deeper than standard black. It absorbs distractions and makes syntax colors glow with purpose.
+- **Cult Violet Accents:** Strategic use of violet to highlight the most critical keywords and active states, projecting authority and focus.
+- **Neon Logic:** High-contrast syntax highlighting based on the importance of each token. Strings represent value (Emerald), keywords represent rules (Rose).
+
+## 2. Engineered for Deep Work
+We know what it's like to be at it at 3 AM. **BOS Protocol** is calibrated to minimize eye strain during long sessions without sacrificing the "Efecto Wow" required for high-quality screen transmissions.
+
+## 3. Recommended Configuration
+To achieve the full **BOS Cult** aesthetic, we recommend adding this to your `settings.json`:
+
+```json
+{
+  "editor.fontFamily": "'JetBrains Mono', 'Fira Code', monospace",
+  "editor.fontLigatures": true,
+  "editor.minimap.enabled": false,
+  "editor.lineHeight": 24,
+  "workbench.activityBar.location": "hidden"
+}
+```
+
+## 4. Join the Pioneers
+This theme is part of the **BOS (Business Operating System)** infrastructure. We don't just write code; we build the future of business operations.
+
+---
+Built with obsession by **erpbsg**.
+"Domina tu Negocio. Domina tu Código."

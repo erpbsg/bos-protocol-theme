@@ -1,0 +1,74 @@
+{
+  "name": "BOS Protocol",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#050507",
+    "editor.foreground": "#e2e8f0",
+    "sideBar.background": "#030304",
+    "activityBar.background": "#030304",
+    "activityBar.activeBorder": "#7c3aed",
+    "activityBar.foreground": "#e2e8f0",
+    "statusBar.background": "#09090b",
+    "statusBar.foreground": "#94a3b8",
+    "titleBar.activeBackground": "#050507",
+    "editorLineNumber.foreground": "#334155",
+    "editorLineNumber.activeForeground": "#7c3aed",
+    "editor.lineHighlightBackground": "#7c3aed15",
+    "editorCursor.foreground": "#a78bfa",
+    "editor.selectionBackground": "#7c3aed40",
+    "list.activeSelectionBackground": "#7c3aed30",
+    "list.activeSelectionForeground": "#ffffff",
+    "list.hoverBackground": "#7c3aed15",
+    "terminal.background": "#050507",
+    "terminal.foreground": "#e2e8f0",
+    "editorBracketHighlight.foreground1": "#7c3aed",
+    "editorBracketHighlight.foreground2": "#38bdf8",
+    "editorBracketHighlight.foreground3": "#f472b6"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#475569",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "settings": {
+        "foreground": "#c084fc",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": ["entity.name.function", "support.function"],
+      "settings": {
+        "foreground": "#38bdf8"
+      }
+    },
+    {
+      "scope": ["string", "string.template"],
+      "settings": {
+        "foreground": "#34d399"
+      }
+    },
+    {
+      "scope": ["variable", "variable.parameter"],
+      "settings": {
+        "foreground": "#e2e8f0"
+      }
+    },
+    {
+      "scope": ["constant.numeric", "constant.language"],
+      "settings": {
+        "foreground": "#fbbf24"
+      }
+    },
+    {
+      "scope": "entity.name.tag",
+      "settings": {
+        "foreground": "#f472b6"
+      }
+    }
+  ]
+}
