@@ -158,13 +158,21 @@
     {
       "scope": "markup.bold.markdown",
       "settings": {
+        "foreground": "#E91E63",
         "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": "punctuation.definition.bold.markdown",
+      "settings": {
+        "foreground": "#818cf8",
+        "fontStyle": ""
       }
     },
     {
       "scope": "markup.italic.markdown",
       "settings": {
-        "fontStyle": ""
+        "fontStyle": "italic"
       }
     }
   ]
